@@ -1,0 +1,5 @@
+opencv-python
+numpy
+twilio
+PyQt5
+ultralytics
